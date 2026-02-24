@@ -231,7 +231,7 @@ def handle_client(conn, addr):
             log(f"[DISCONNECTED] {addr} disconnected.\n")
     else:
         log(f"[NEW CONNECTION] {addr} connected.\n")
-        handle_simple()
+        handle_simple(conn)
         log(f"[DISCONNECTED] {addr} disconnected.\n")
         
 class conn_handler:

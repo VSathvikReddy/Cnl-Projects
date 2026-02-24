@@ -1,5 +1,5 @@
 import os
-RCNAME = "RC"
+RCNAME = "Shaastra Reverse Coding X 2026"
 LOGS = False
 
 LOGIN = False # Set to false if you want to allow people to directly query the server
