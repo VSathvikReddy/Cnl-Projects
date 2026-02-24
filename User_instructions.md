@@ -132,7 +132,7 @@ hr {
 </style>
 
 
-# <center>Reverse Coding X — Prelims 2 <br>**User Guide**</center>
+# <center>[Reverse Coding X ](https://unstop.com/hackathons/reverse-coding-x-shaastra-2026-iit-madras-1583413)— Prelims 2 <br>**User Guide**</center>
 <center>Contest on:</center>
 
 <center><b>12th December 2025</b></center>
@@ -256,5 +256,6 @@ Enter any number of integers with only space between (1e9 > |a[i]|).
 ```
 4. Deduce equivalent logic by giving multiple inputs and seeing their output. Start coding the logic as per the CodeChef input format in CodeChef code editor.
 5. Type `-1` to return to the main menu.
+
 
 ---
