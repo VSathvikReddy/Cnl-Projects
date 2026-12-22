@@ -1,0 +1,8 @@
+local_test
+*.log
+*.out
+users.pkl
+__pycache__
+*.json
+mykey.key
+config.py
