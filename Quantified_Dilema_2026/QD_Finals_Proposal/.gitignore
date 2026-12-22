@@ -1,0 +1,25 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+
+# ---- Google API secrets (CRITICAL) ----
+Downloader/credentials.json
+Downloader/token.pickle
+Downloader/__pycache__/
+
+# ---- Submissions (generated content) ----
+Submissions/
+
+# ---- Docker ----
+*.log
+*.pid
+
+# ---- OS / Editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ---- Virtual envs ----
+venv/
+.venv/
